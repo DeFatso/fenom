@@ -1,0 +1,71 @@
+/* ServicesCTA.css */
+
+.services-cta {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-cta::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.05) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.services-cta-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 6%;
+  position: relative;
+  z-index: 2;
+}
+
+.services-cta-content {
+  text-align: center;
+}
+
+.services-cta-content h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.services-cta-content p {
+  font-size: 1.1rem;
+  color: #b0b0b0;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.services-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .services-cta {
+    padding: 60px 0;
+  }
+  .services-cta-content h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-cta-content h2 {
+    font-size: 1.8rem;
+  }
+}

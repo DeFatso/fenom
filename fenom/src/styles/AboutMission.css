@@ -1,0 +1,43 @@
+.about-mission {
+  padding: 100px 20px;
+  background: #fff;
+}
+
+.about-mission-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about-section-tag {
+  color: #6366f1;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-mission h2 {
+  font-size: 2.5rem;
+  margin: 15px 0 50px;
+}
+
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.about-mission-card {
+  background: #f8fafc;
+  padding: 35px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.about-mission-card:hover {
+  transform: translateY(-8px);
+}
+
+.about-mission-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}

@@ -1,0 +1,110 @@
+/* Portfolio.css */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.portfolio-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.port-card {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.port-card-inner {
+  padding: 2.5rem;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  overflow: hidden;
+}
+
+.port-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.15;
+  transition: opacity 0.4s;
+}
+
+.port-card:hover .port-bg {
+  opacity: 0.25;
+}
+
+.port-bg-1 {
+  background: linear-gradient(135deg, #00e5ff, #7c3aed);
+}
+
+.port-bg-2 {
+  background: linear-gradient(135deg, #f97316, #ec4899);
+}
+
+.port-bg-3 {
+  background: linear-gradient(135deg, #10b981, #00e5ff);
+}
+
+.port-bg-4 {
+  background: linear-gradient(135deg, #7c3aed, #f97316);
+}
+
+.port-tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.port-card h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.port-card p {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 0.35rem;
+}
+
+.port-arrow {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.75rem;
+  transition: all 0.3s;
+}
+
+.port-card:hover .port-arrow {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #000;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}

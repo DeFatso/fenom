@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+.home-about-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: visible;
+  font-family: 'Roboto', sans-serif;
+  background: #f5f5f5;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.home-about-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5rem;
+
+  padding: 5rem 6%;
+  background: #f5f5f5;
+  position: relative;
+  z-index: 2;
+}
+
+.home-about-images {
+  position: relative;
+  width: 50%;
+  max-width: 700px;
+}
+
+.home-img-main {
+  border: 8px solid #8de5f0;
+}
+
+.home-img-main img {
+  width: 100%;
+  display: block;
+}
+
+.home-img-overlay {
+  position: absolute;
+  width: 45%;
+  right: -40px;
+  bottom: -60px;
+
+  border: 8px solid #8de5f0;
+  background: #fff;
+}
+
+.home-img-overlay img {
+  width: 100%;
+  display: block;
+}
+
+.home-btn-learn {
+  margin-top: 100px;
+
+  border: 4px solid #8de5f0;
+  border-radius: 14px;
+
+  background: white;
+  padding: 14px 36px;
+
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-btn-learn:hover {
+  background: #8de5f0;
+  transform: translateY(-3px);
+}
+
+.home-about-content {
+  width: 40%;
+}
+
+.home-eyebrow {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.home-heading {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 1.1;
+  font-weight: 400;
+}
+
+.home-highlight {
+  color: #8de5f0;
+}
+
+.home-squiggle-top {
+  width: 220px;
+  margin-top: 3rem;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.home-services-bottom {
+  position: relative;
+
+  min-height: 650px;
+
+  background: #8de5f0;
+
+  padding: 8rem 6%;
+
+  overflow: visible;
+  z-index: 1;
+}
+
+.home-services-content {
+  width: 45%;
+  position: relative;
+  z-index: 10;
+}
+
+.home-heading-dark {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 1.1;
+  margin: 1rem 0 2rem;
+}
+
+.home-description {
+  max-width: 500px;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+  font-size: 1.2rem;
+}
+
+.home-btn-services {
+  border: 4px solid black;
+  border-radius: 16px;
+
+  background: transparent;
+
+  padding: 16px 40px;
+
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-btn-services:hover {
+  background: black;
+  color: #8de5f0;
+  transform: translateY(-3px);
+}
+
+.home-squiggle-bg {
+  position: absolute;
+
+  left: 0;
+  top: -120px;
+
+  width: 700px;
+
+  opacity: 0.3;
+  z-index: 1;
+}
+
+/* =========================
+   WOMAN IMAGE - AT ABSOLUTE BOTTOM
+========================= */
+
+.home-woman-image {
+  position: absolute;
+
+  right: 0;
+  bottom: 0;  /* At the very bottom of the wrapper */
+
+  width: 850px;
+  height: auto;
+
+  z-index: 20;
+
+  /* No transform - sits flush at bottom */
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .home-about-top {
+    flex-direction: column;
+  }
+
+  .home-about-images,
+  .home-about-content {
+    width: 100%;
+  }
+
+  .home-services-bottom {
+    min-height: auto;
+    padding-bottom: 4rem;
+  }
+
+  .home-services-content {
+    width: 100%;
+  }
+
+  /* On tablet, woman image becomes relative and stays at bottom of content */
+  .home-woman-image {
+    position: relative;
+    display: block;
+    margin: 3rem auto 0;
+    width: 100%;
+    max-width: 500px;
+    right: auto;
+    bottom: auto;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .home-heading,
+  .home-heading-dark {
+    font-size: 2.5rem;
+  }
+
+  .home-img-overlay {
+    width: 50%;
+    right: 0;
+  }
+
+  .home-btn-learn,
+  .home-btn-services {
+    width: 100%;
+    max-width: 260px;
+  }
+  
+  .home-services-bottom {
+    padding: 4rem 5%;
+  }
+  
+  .home-description {
+    font-size: 1rem;
+  }
+  
+  .home-squiggle-bg {
+    width: 400px;
+    top: -80px;
+  }
+  
+  .home-woman-image {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-eyebrow {
+    font-size: 1.2rem;
+  }
+  
+  .home-btn-learn,
+  .home-btn-services {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+  
+  .home-img-overlay {
+    width: 55%;
+    right: -10px;
+    bottom: -30px;
+    border-width: 4px;
+  }
+  
+  .home-btn-learn {
+    margin-top: 60px;
+  }
+  
+  .home-squiggle-top {
+    width: 150px;
+  }
+  
+  .home-squiggle-bg {
+    width: 250px;
+    top: -50px;
+  }
+  
+  .home-woman-image {
+    max-width: 300px;
+  }
+}
+
+/* Landscape orientation */
+@media (max-height: 600px) and (orientation: landscape) {
+  .home-about-top {
+    padding: 2rem 6%;
+  }
+  
+  .home-services-bottom {
+    min-height: auto;
+    padding: 3rem 6%;
+  }
+  
+  .home-woman-image {
+    width: 400px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1800px) {
+  .home-woman-image {
+    width: 1000px;
+    right: 50px;
+  }
+  
+  .home-services-bottom {
+    min-height: 800px;
+  }
+}

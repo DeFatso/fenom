@@ -1,0 +1,140 @@
+/* AboutTeam.css */
+
+.about-team {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #0f0f0f 0%, #121212 100%);
+  width: 100%;
+}
+
+.about-team-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 6%;
+}
+
+.about-team-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-team-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.about-team-header p {
+  color: #b0b0b0;
+  font-size: 1.1rem;
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.about-team-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.about-team-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.about-team-avatar {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-team-avatar-placeholder {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.about-team-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.about-team-role {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.about-team-bio {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.about-team-social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-link {
+  color: #b0b0b0;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  color: #fff;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .about-team {
+    padding: 60px 0;
+  }
+
+  .about-team-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .about-team-card {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-team {
+    padding: 40px 0;
+  }
+
+  .about-team-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-team-avatar-placeholder {
+    width: 90px;
+    height: 90px;
+    font-size: 2rem;
+  }
+}

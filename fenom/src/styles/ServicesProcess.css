@@ -1,0 +1,135 @@
+/* ServicesProcess.css */
+
+.services-process {
+  padding: 80px 0;
+  background: #0a0a0a;
+  width: 100%;
+}
+
+.services-process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 6%;
+}
+
+.services-process-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.services-process-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.services-process-header p {
+  color: #b0b0b0;
+  font-size: 1.1rem;
+}
+
+.process-steps {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.process-step {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.step-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff 0%, #666 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  min-width: 80px;
+}
+
+.step-content {
+  flex: 1;
+  padding-bottom: 30px;
+}
+
+.step-content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.step-content p {
+  color: #b0b0b0;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.step-connector {
+  position: absolute;
+  left: 40px;
+  top: 60px;
+  width: 2px;
+  height: calc(100% - 20px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 100%);
+}
+
+.process-step:last-child .step-connector {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .services-process {
+    padding: 60px 0;
+  }
+
+  .services-process-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .process-step {
+    gap: 20px;
+  }
+
+  .step-number {
+    font-size: 2rem;
+    min-width: 60px;
+  }
+
+  .step-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .step-connector {
+    left: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-process {
+    padding: 40px 0;
+  }
+
+  .services-process-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .process-step {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+
+  .step-number {
+    font-size: 1.8rem;
+  }
+
+  .step-connector {
+    display: none;
+  }
+}

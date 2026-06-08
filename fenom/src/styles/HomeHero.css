@@ -1,0 +1,221 @@
+/* HomeHero.css */
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  
+  /* Option 1: Cover - fills entire viewport (may crop edges slightly) */
+  background-image: url("/images/hero-bg.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  
+  /* Fallback color */
+  background-color: #000;
+  
+  display: flex;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* Dark overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.85) 10%,
+    rgba(0, 0, 0, 0.4) 45%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+  
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 6%;
+}
+
+.hero-left {
+  max-width: 650px;
+}
+
+.hero-logo {
+  width: 240px;
+  margin-bottom: 30px;
+  object-fit: contain;
+}
+
+.hero-left h1 {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero-left p {
+  color: #d6d6d6;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 620px;
+}
+
+/* Alternative: If you want the image to stretch exactly without cropping */
+/* Uncomment the section below and comment the background properties above */
+/*
+.hero {
+  background-image: url("/images/hero-bg.png");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+*/
+
+/* Alternative: If you want contain with black bars removed */
+/*
+.hero {
+  background-image: url("/images/hero-bg.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #000;
+}
+*/
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 1200px) {
+  .hero-left h1 {
+    font-size: 3.8rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .overlay {
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.8) 0%,
+      rgba(0, 0, 0, 0.5) 100%
+    );
+  }
+  
+  .hero-content {
+    padding: 120px 6% 80px;
+  }
+  
+  .hero-left h1 {
+    font-size: 3rem;
+  }
+  
+  .hero-logo {
+    width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-position: 70% center;
+  }
+  
+  .hero-content {
+    padding: 100px 5% 70px;
+    text-align: center;
+  }
+  
+  .hero-left {
+    max-width: 100%;
+  }
+  
+  .hero-left h1 {
+    font-size: 2.4rem;
+  }
+  
+  .hero-left p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .hero-logo {
+    width: 170px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .overlay {
+    background: rgba(0, 0, 0, 0.7);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    background-size: cover;
+    background-position: 60% center;
+  }
+  
+  .hero-left h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-left p {
+    font-size: 0.95rem;
+  }
+  
+  .hero-logo {
+    width: 150px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-left h1 {
+    font-size: 1.6rem;
+  }
+  
+  .hero-left p {
+    font-size: 0.85rem;
+  }
+}
+
+/* Landscape orientation fix */
+@media (max-height: 600px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 80px 0;
+  }
+  
+  .hero-content {
+    padding: 60px 6%;
+  }
+  
+  .hero-left h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  
+  .hero-left p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Ensure body has no margins */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
